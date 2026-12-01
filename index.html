@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Studio Juliana Mello</title>
+<meta name="description" content="Studio Juliana Mello, próximo ao Metrô Capão Redondo (SP). Cílios, unhas, sobrancelhas, micropigmentação, bronze e estética. Veja os valores e agende pelo WhatsApp.">
+<link rel="canonical" href="https://studiojulianamello.github.io/">
+<meta name="theme-color" content="#1c1b1c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio Juliana Mello · Beleza que eleva sua autoestima">
+<meta property="og:description" content="Cílios, unhas, sobrancelhas, micropigmentação e estética pertinho do Metrô Capão Redondo.">
+<meta property="og:url" content="https://studiojulianamello.github.io/">
+<meta property="og:image" content="https://studiojulianamello.github.io/img/juliana.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap">
+<style>
+/* Layout: salão de luxo em papel blush. Arco com a foto do studio, cardápio de serviços em duas colunas com sacolinha que monta a mensagem de WhatsApp, faixa vinho para o laser. Tema único (identidade da marca). */
+:root{
+  --bg:#f5f3f4; --paper:#ffffff; --ink:#1e1c1d; --muted:#6b6769;
+  --wine:#b4577a; --wine-2:#9c4566; --rose:#f2c3d2; --soft:#f9e7ee; --gold:#a8a3a6; --deep:#1c1b1c; --deep-ink:#f5f1f3;
+  --grey:#4a4648; --line:rgba(30,28,29,.12);
+  --f-caps:"Cinzel","Trajan Pro",Georgia,serif;
+  --f-display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --f-script:"Pinyon Script","Great Vibes","Brush Script MT",cursive;
+  --f-body:"Jost","Futura","Century Gothic",system-ui,sans-serif;
+  --r-lg:26px; --r-md:16px;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.005em}
+p{margin:0}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px;border-radius:8px}
+.w{width:100%;max-width:1200px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));position:relative;z-index:1}
+section{position:relative;padding-block:clamp(60px,9vw,116px)}
+.eyebrow{font-family:var(--f-caps);font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--wine);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--gold)}
+.script{font-family:var(--f-script);font-weight:400;color:var(--wine);letter-spacing:0}
+.h2{font-size:clamp(40px,6vw,72px)}
+.h2 .script{font-size:1.18em;line-height:.6}
+.lead{font-size:clamp(16.5px,1.6vw,19px);color:var(--muted);max-width:58ch}
+.sec-head{display:grid;gap:16px;margin-bottom:clamp(28px,4vw,48px)}
+
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font-family:var(--f-caps);font-weight:600;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;padding:15px 24px 14px;border-radius:999px;background:var(--deep);color:#fff;box-shadow:0 0 0 1.5px var(--deep) inset,0 14px 26px -16px rgba(28,27,28,.7);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);background:var(--wine);box-shadow:0 0 0 1.5px var(--wine) inset,0 18px 30px -14px var(--wine)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:0 0 0 1.5px var(--line) inset}
+.btn.ghost:hover{box-shadow:0 0 0 1.5px var(--wine) inset}
+.btn.light{background:rgba(255,255,255,.1);color:var(--deep-ink);box-shadow:0 0 0 1.5px rgba(255,255,255,.25) inset}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* entrada */
+.intro{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(120% 80% at 50% 30%,#3a3738,var(--deep));color:var(--deep-ink);transition:transform 1s cubic-bezier(.7,0,.2,1),border-radius 1s cubic-bezier(.7,0,.2,1);animation:introGone 0s 4.5s forwards}
+.intro__in{display:grid;justify-items:center;gap:6px;text-align:center;padding:16px}
+.intro__jm{font-family:var(--f-caps);font-size:clamp(70px,13vw,128px);line-height:1;color:#c9c4c6;letter-spacing:-.04em;animation:pop .9s cubic-bezier(.2,.8,.2,1) both}
+.intro__name{font-family:var(--f-caps);font-size:clamp(15px,2.6vw,22px);letter-spacing:.34em;animation:pop .8s .35s cubic-bezier(.2,.8,.2,1) both}
+.intro__mello{font-family:var(--f-script);font-size:clamp(46px,9vw,84px);line-height:.9;color:var(--rose);clip-path:inset(0 100% 0 0);animation:write 1.1s .7s cubic-bezier(.5,0,.2,1) forwards}
+.intro.done{transform:translateY(-100%);border-radius:0 0 50% 50% / 0 0 16vh 16vh}
+@keyframes pop{from{opacity:0;transform:translateY(24px)}}
+@keyframes write{to{clip-path:inset(0 0 0 0)}}
+@keyframes introGone{to{visibility:hidden;pointer-events:none}}
+
+/* faixa de prévia + nav */
+.preview{background:var(--deep);color:var(--deep-ink);font-size:12.5px;letter-spacing:.08em;text-align:center;padding:8px 16px;position:relative;z-index:61}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;padding-block:10px}
+.nav .bar{display:flex;align-items:center;gap:14px;justify-content:space-between;background:rgba(255,250,248,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:7px 7px 7px 10px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:44px;height:44px;border-radius:50%;background:#fff;object-fit:cover}
+.logo span{display:grid;line-height:1}
+.logo small{font-family:var(--f-caps);font-size:9.5px;letter-spacing:.38em;color:var(--muted)}
+.logo b{font-family:var(--f-caps);font-weight:600;font-size:16px;letter-spacing:.08em}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.nav ul a{font-size:14px;font-weight:500;text-decoration:none;padding:8px 13px;border-radius:999px;color:var(--muted);transition:.2s;white-space:nowrap}
+.nav ul a:hover{background:var(--soft);color:var(--ink)}
+@media(max-width:980px){.nav ul{display:none}}
+.logo b{white-space:nowrap}
+@media(max-width:420px){.logo small{display:none}.logo b{font-size:13.5px;letter-spacing:.04em}.logo img{width:38px;height:38px}.nav .btn{padding:12px 16px 11px;font-size:12px}}
+
+/* hero */
+.hero{padding-block:clamp(26px,4vw,56px) clamp(56px,8vw,100px);overflow:clip}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(48px,7.4vw,98px);margin-block:20px 22px}
+.hero h1 .script{display:block;font-size:1.2em;line-height:.85;margin-top:.04em}
+.hero .lead{margin-bottom:30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line)}
+.hero-meta div{font-size:13.5px;color:var(--muted);max-width:16ch}
+.hero-meta b{display:block;font-family:var(--f-display);font-size:34px;line-height:1.05;color:var(--wine);font-weight:600;font-variant-numeric:lining-nums}
+.arch{position:relative;max-width:480px;width:100%;margin-inline:auto;aspect-ratio:4/5.1}
+.arch__img{position:absolute;inset:0;border-radius:999px 999px var(--r-lg) var(--r-lg);overflow:hidden;background:var(--soft);box-shadow:0 30px 60px -36px rgba(28,27,28,.55)}
+.arch__img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.arch::before{content:"";position:absolute;inset:-14px;border:1px solid var(--gold);border-radius:999px 999px 34px 34px;opacity:.7}
+.bubble{position:absolute;width:clamp(96px,11vw,132px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid var(--paper);box-shadow:0 18px 34px -16px rgba(28,27,28,.5);animation:float 7s ease-in-out infinite;z-index:2}
+.bubble img{width:100%;height:100%;object-fit:cover}
+.bubble.b1{left:-10%;top:14%}
+.bubble.b2{right:-8%;bottom:18%;animation-delay:-3s}
+.tag{position:absolute;z-index:3;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:500;box-shadow:0 14px 28px -16px rgba(28,27,28,.45);display:flex;gap:8px;align-items:center;white-space:nowrap;animation:float 6s ease-in-out infinite}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.tag.t1{right:-4%;top:9%;animation-delay:-1s}
+.tag.t2{left:2%;bottom:5%;animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.arch{max-width:400px}.bubble.b1{left:-2%}.bubble.b2{right:-2%}.tag.t1{right:0}}
+
+/* faixa */
+.ribbon{background:var(--deep);color:#fff;overflow:hidden;white-space:nowrap;padding-block:16px;border-block:1px solid var(--gold)}
+.ribbon .t{display:inline-flex;animation:marq 40s linear infinite}
+.ribbon span{display:inline-flex;align-items:center;gap:28px;padding-right:28px;font-family:var(--f-caps);font-size:clamp(16px,1.8vw,21px);letter-spacing:.22em}
+.ribbon span i{font-family:var(--f-script);font-style:normal;letter-spacing:0;font-size:1.7em;color:var(--rose);line-height:.6}
+.ribbon span::after{content:"♡";color:var(--rose);letter-spacing:0;font-size:.9em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* procedimentos */
+.menu{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.cats{position:sticky;top:96px;display:grid;gap:6px}
+.cat{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:14px;padding:8px 12px 8px 8px;cursor:pointer;transition:.2s}
+.cat img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--paper);box-shadow:0 0 0 1px var(--line)}
+.cat b{display:block;font-family:var(--f-display);font-size:21px;font-weight:600;line-height:1.1}
+.cat small{color:var(--muted);font-size:12.5px}
+.cat:hover{background:var(--soft)}
+.cat[aria-selected="true"]{background:var(--paper);border-color:var(--line);box-shadow:0 14px 30px -22px rgba(28,27,28,.5)}
+.cat[aria-selected="true"] img{box-shadow:0 0 0 2px var(--wine)}
+.search{position:relative;margin-bottom:10px}
+.search input{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:13px 18px 13px 44px;font-size:15px;outline:none;transition:border-color .2s}
+.search input:focus{border-color:var(--wine)}
+.search svg{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--muted)}
+.panel{background:var(--paper);border-radius:var(--r-lg);overflow:hidden;box-shadow:0 1px 0 var(--line),0 30px 60px -44px rgba(28,27,28,.55)}
+.panel__head{position:relative;min-height:190px;display:grid;align-content:end;padding:clamp(20px,3vw,32px);color:#fff;overflow:hidden}
+.panel__head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel__head::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,27,28,.82),rgba(28,27,28,.4) 60%,rgba(28,27,28,0))}
+.panel__head>*{position:relative;z-index:1}
+.panel__head h3{font-size:clamp(34px,4.4vw,52px)}
+.panel__head p{font-family:var(--f-caps);font-size:12px;letter-spacing:.24em;text-transform:uppercase;opacity:.9;margin-top:6px}
+.panel__body{padding:clamp(10px,2vw,20px) clamp(14px,3vw,32px) clamp(20px,3vw,30px)}
+.grp{font-family:var(--f-caps);font-size:12.5px;letter-spacing:.28em;color:var(--wine);padding:22px 0 6px;display:flex;align-items:center;gap:14px}
+.grp::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:14px;align-items:center;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item h4{margin:0;font-family:var(--f-display);font-size:23px;font-weight:600;line-height:1.1}
+.item h4 em{font-style:normal;font-family:var(--f-body);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--soft);color:var(--wine);padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:4px;white-space:nowrap}
+.item p{font-size:14.5px;color:var(--muted);line-height:1.5;margin-top:4px}
+.item .cat-of{font-family:var(--f-caps);font-size:10.5px;letter-spacing:.2em;color:var(--gold);display:block;margin-bottom:2px}
+.price{text-align:right;font-weight:600;color:var(--wine);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:17px}
+.price small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.add{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--wine);background:transparent;color:var(--wine);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.add svg{width:18px;height:18px;transition:transform .25s}
+.add:hover{background:var(--soft)}
+.add[aria-pressed="true"]{background:var(--wine);color:#fff}
+.add[aria-pressed="true"] svg{transform:rotate(45deg)}
+.note{margin-top:16px;background:var(--soft);border-radius:14px;padding:14px 18px;font-size:14.5px;color:var(--ink)}
+.note b{color:var(--wine)}
+.empty{padding:36px 4px;color:var(--muted);text-align:center}
+.fine{margin-top:16px;font-size:13px;color:var(--muted)}
+@media(max-width:900px){
+  .menu{grid-template-columns:1fr}
+  .cats{position:static;display:flex;overflow-x:auto;gap:8px;padding:4px 2px 10px;scrollbar-width:none;margin-inline:-4px}
+  .cats::-webkit-scrollbar{display:none}
+  .cats .search{flex:0 0 100%;display:none}
+  .cat{flex:none;width:auto;flex-direction:column;gap:6px;padding:8px 10px;text-align:center}
+  .cat b{font-size:16px}
+  .cat small{display:none}
+  .search.m{display:block}
+}
+@media(min-width:901px){.search.m{display:none}}
+@media(max-width:520px){.item{grid-template-columns:minmax(0,1fr) 44px;row-gap:6px}.price{grid-column:1;grid-row:2;text-align:left}.add{grid-column:2;grid-row:1 / span 2}.price small{display:inline;margin-right:6px}.hero .eyebrow{letter-spacing:.2em;font-size:11.5px}}
+
+/* sacolinha */
+.bag{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:70;width:min(640px,calc(100% - 24px));background:var(--deep);color:var(--deep-ink);border-radius:22px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6),0 0 0 1px rgba(242,195,210,.35) inset;transition:transform .45s cubic-bezier(.2,.9,.3,1.05)}
+.bag.on{transform:translate(-50%,0)}
+.bag__bar{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 18px}
+.bag__toggle{flex:1;min-width:0;display:flex;align-items:center;gap:12px;background:none;border:0;cursor:pointer;text-align:left;padding:0;color:inherit}
+.bag__count{width:34px;height:34px;border-radius:50%;background:var(--rose);color:var(--deep);display:grid;place-items:center;font-weight:600;flex:none}
+.bag__sum{min-width:0}
+.bag__sum b{display:block;font-family:var(--f-display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.bag__sum small{font-size:12px;opacity:.75}
+.bag .btn{background:var(--wine);box-shadow:none;padding:13px 18px 12px;font-size:12px;flex:none}
+.bag__list{max-height:0;overflow:auto;transition:max-height .35s;padding:0 18px}
+.bag.open .bag__list{max-height:min(46vh,360px);padding-bottom:12px}
+.bag__list li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.1);font-size:14.5px;align-items:center}
+.bag__list ul{list-style:none;margin:0;padding:0}
+.bag__list button{background:none;border:0;color:var(--rose);cursor:pointer;font-size:13px;padding:4px 0 4px 10px;text-decoration:underline}
+.bag__list .tot{opacity:.75;font-size:12.5px;padding:6px 0 0}
+@media(max-width:480px){.bag .btn span{display:none}.bag .btn{padding:13px 15px}}
+
+/* sobre */
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,84px);align-items:center}
+.about .pic{position:relative;max-width:440px;width:100%;margin-inline:auto}
+.about .pic img{width:100%;aspect-ratio:500/640;object-fit:cover;border-radius:var(--r-lg) var(--r-lg) 999px 999px}
+.about .pic::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold);border-radius:var(--r-lg) var(--r-lg) 999px 999px;z-index:-1}
+.about .seal{position:absolute;left:-8%;bottom:8%;width:120px;height:120px;border-radius:50%;background:#fff;padding:6px;box-shadow:0 16px 30px -16px rgba(28,27,28,.5)}
+.about .seal img{width:100%;height:100%;border-radius:50%;aspect-ratio:1;object-fit:contain}
+.about blockquote{margin:24px 0 0;font-family:var(--f-display);font-style:italic;font-size:clamp(22px,2.6vw,30px);line-height:1.25;color:var(--wine);padding-left:20px;border-left:1px solid var(--gold)}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:30px}
+.perk{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.35}
+.perk::before{content:"♡";color:var(--wine);font-size:16px;line-height:1.1}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .seal{left:0;width:96px;height:96px}}
+
+/* antes de vir */
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border-radius:var(--r-lg);padding:clamp(22px,3vw,32px);border:1px solid var(--line);display:grid;gap:14px;align-content:start}
+.card h3{font-size:30px}
+.card ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.card li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:15px;line-height:1.45}
+.card li i{font-style:normal;color:var(--wine);font-family:var(--f-display);font-size:20px;line-height:1.1;font-weight:700}
+.card.dark{background:var(--deep);color:var(--deep-ink);border-color:var(--deep)}
+.card.dark h3 .script{color:var(--rose)}
+.card.dark li i{color:var(--rose)}
+.big2x{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.big2x b{font-family:var(--f-display);font-size:64px;line-height:.9;color:var(--wine)}
+.pix{border-top:1px dashed var(--line);padding-top:14px;display:grid;gap:8px;font-size:14.5px}
+.pix code{font-family:var(--f-body);font-weight:600;font-size:17px;letter-spacing:.02em}
+.copy{justify-self:start;border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer}
+.copy:hover{border-color:var(--wine)}
+@media(max-width:980px){.info{grid-template-columns:1fr}}
+
+/* local */
+.loc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.addr{font-family:var(--f-display);font-size:clamp(32px,4.4vw,52px);line-height:1.05;margin:18px 0 8px;font-weight:600}
+.contacts{display:grid;gap:10px;margin-top:22px}
+.contacts a,.contacts div{display:flex;gap:12px;align-items:center;text-decoration:none;font-size:16px}
+.contacts svg{width:22px;height:22px;color:var(--wine);flex:none}
+.metro{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px;display:grid;gap:12px;justify-items:start}
+.metro b{font-family:var(--f-caps);letter-spacing:.2em;font-size:12.5px;color:var(--muted)}
+.metro strong{font-family:var(--f-display);font-size:34px;line-height:1.05}
+.line5{display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.line5 i{width:14px;height:14px;border-radius:50%;background:#9b3894}
+@media(max-width:860px){.loc{grid-template-columns:1fr}}
+
+footer{background:var(--deep);color:var(--deep-ink);padding-block:64px 44px;text-align:center}
+footer .w{display:grid;gap:22px;justify-items:center}
+footer .big{font-family:var(--f-script);font-size:clamp(54px,9vw,104px);line-height:1;color:var(--rose)}
+footer p{opacity:.8}
+footer .btn{background:var(--rose);color:var(--deep);box-shadow:none}
+footer .btn:hover{background:#fff;color:var(--deep)}
+footer .fl{font-size:13px;opacity:.6;letter-spacing:.06em}
+
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;width:58px;height:58px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px var(--rose),0 14px 28px -10px rgba(28,27,28,.6);transition:opacity .3s,transform .3s}
+.wa svg{width:28px;height:28px}
+.wa.hide{opacity:0;transform:scale(.6);pointer-events:none}
+.toast{position:fixed;left:50%;top:calc(80px + env(safe-area-inset-top,0px));transform:translate(-50%,-20px);background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:99;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rv{transform:translateY(24px);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{transform:none}
+/* quem sou eu */
+#juliana{background:var(--paper);overflow:hidden}
+.me{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,6vw,90px);align-items:center}
+.me__bg{position:absolute;right:-2%;top:6%;font-family:var(--f-script);font-size:clamp(120px,19vw,280px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(180,87,122,.18);pointer-events:none;white-space:nowrap;user-select:none}
+.me h2 .script{color:var(--wine)}
+.me .lead + .lead{margin-top:14px}
+.me__quote{margin:26px 0 0;font-family:var(--f-display);font-style:italic;font-size:clamp(22px,2.5vw,29px);line-height:1.25;color:var(--ink);padding-left:20px;border-left:2px solid var(--rose)}
+.me__stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.me__stats div{background:var(--bg);border-radius:var(--r-md);padding:16px 16px 14px;border:1px solid var(--line)}
+.me__stats b{display:block;font-family:var(--f-display);font-size:clamp(30px,3.4vw,40px);font-weight:600;line-height:1;color:var(--wine)}
+.me__stats span{display:block;font-size:13.5px;line-height:1.35;color:var(--muted);margin-top:6px}
+.me__more{margin-top:28px}
+.me__more h3{font-family:var(--f-caps);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:400}
+.me__chips{display:flex;flex-wrap:wrap;gap:8px}
+.me__chips span{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;background:var(--soft);font-size:14px;line-height:1.2;color:var(--ink)}
+.me__chips span::before{content:"♡";color:var(--wine)}
+.me__sign{margin:26px 0 0;font-family:var(--f-script);font-size:clamp(40px,4.6vw,56px);line-height:1;color:var(--wine)}
+.me__sign small{display:block;font-family:var(--f-caps);font-size:11px;letter-spacing:.3em;color:var(--muted);margin-top:8px}
+.me__pic{position:relative;max-width:460px;width:100%;margin-inline:auto}
+.me__pic img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:50% 30%;border-radius:999px 999px var(--r-lg) var(--r-lg);box-shadow:0 40px 70px -40px rgba(28,27,28,.55)}
+.me__pic::before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:1px solid var(--rose);border-radius:999px 999px var(--r-lg) var(--r-lg);z-index:-1}
+.me__pic::after{content:"";position:absolute;width:62%;aspect-ratio:1;left:-22%;bottom:-8%;border-radius:50%;background:var(--soft);z-index:-2}
+.me__badge{position:absolute;left:-9%;bottom:12%;background:var(--deep);color:var(--deep-ink);border-radius:20px;padding:16px 20px 14px;box-shadow:0 22px 40px -20px rgba(0,0,0,.6);text-align:center}
+.me__badge b{display:block;font-family:var(--f-display);font-size:40px;font-weight:600;line-height:.9;color:var(--rose)}
+.me__badge span{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-top:6px}
+.me__tag{position:absolute;right:-5%;top:60%;background:#fff;border-radius:999px;padding:9px 16px;font-family:var(--f-script);font-size:24px;line-height:1;color:var(--wine);box-shadow:0 14px 30px -16px rgba(28,27,28,.45);transform:rotate(-6deg)}
+@media(max-width:900px){.me{grid-template-columns:1fr}.me__pic{order:-1;max-width:340px}.me__badge{left:-4%}.me__tag{right:-2%;top:64%}.me__bg{top:2%}}
+@media(max-width:520px){.me__stats{grid-template-columns:1fr 1fr}.me__stats div:last-child{grid-column:1 / -1}.me__pic{max-width:290px}.me__badge{padding:12px 15px 11px}.me__badge b{font-size:32px}}
+/* bronze saudável */
+#bronze{background:linear-gradient(180deg,var(--bg),#f7ece9 45%,var(--bg));overflow:hidden}
+.bz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.bz h2{font-family:var(--f-caps);font-weight:400;font-size:clamp(22px,2.6vw,30px);letter-spacing:.14em;line-height:1.1;margin:16px 0 0;text-transform:uppercase}
+.bz h2 strong{display:block;font-weight:400;font-size:clamp(46px,6.6vw,84px);letter-spacing:.04em;color:#b8735e;line-height:1}
+.bz__tag{font-family:var(--f-script);font-size:clamp(30px,3.6vw,42px);line-height:1.1;color:var(--ink);margin:8px 0 18px}
+.bz__ben{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;margin:26px 0}
+.bz__ben>div{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;align-items:start}
+.bz__ben i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f4c9bb,#d99686);color:#fff;box-shadow:0 10px 20px -12px #b8735e}
+.bz__ben svg{width:22px;height:22px}
+.bz__ben b{display:block;font-size:15px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.bz__ben span{font-size:14px;color:var(--muted);line-height:1.4}
+.bz__prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.bz__prices div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
+.bz__prices small{display:block;font-size:12.5px;color:var(--muted)}
+.bz__prices b{font-family:var(--f-display);font-size:30px;font-weight:600;color:#b8735e;line-height:1.1}
+.bz__prices em{font-style:normal;display:block;font-size:14.5px;font-weight:500}
+.bz__art{position:relative;max-width:500px;width:100%;margin-inline:auto;padding-bottom:16%}
+.bz__main{width:78%;border-radius:999px 999px var(--r-lg) var(--r-lg);overflow:hidden;box-shadow:0 40px 70px -40px rgba(80,40,30,.6)}
+.bz__main img,.bz__side img{width:100%;height:auto;display:block;object-fit:cover}
+.bz__main img{aspect-ratio:3/4;object-position:50% 20%}
+.bz__side{position:absolute;right:0;bottom:0;width:42%;border-radius:var(--r-lg);overflow:hidden;border:6px solid var(--paper);box-shadow:0 30px 50px -26px rgba(80,40,30,.6)}
+.bz__side img{aspect-ratio:3/4;object-position:50% 40%}
+.bz__side figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.6));color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-align:center}
+.bz__quote{position:absolute;left:-4%;bottom:4%;background:var(--deep);color:var(--deep-ink);border-radius:20px;padding:14px 18px;max-width:58%;box-shadow:0 22px 40px -20px rgba(0,0,0,.6)}
+.bz__quote p{margin:0;font-family:var(--f-script);font-size:clamp(20px,2.2vw,26px);line-height:1.1;color:#f4c9bb}
+.bz__quote span{display:block;font-family:var(--f-caps);font-size:12px;letter-spacing:.12em;margin-top:4px}
+.bz__seals{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.bz__seals span{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:8px 13px;border-radius:999px;border:1px solid rgba(184,115,94,.4);color:#8d5040}
+@media(max-width:900px){.bz{grid-template-columns:1fr}.bz__art{max-width:400px}}
+@media(max-width:520px){.bz__ben{grid-template-columns:1fr}.bz__art{max-width:330px}.bz__quote{left:-2%;max-width:64%;padding:12px 14px}}
+.shot.feat{grid-row:span 2}
+.shot.feat button{height:100%}.shot.feat img{height:100%;aspect-ratio:auto}
+@media(max-width:700px){.shot.feat{grid-row:auto;grid-column:1 / -1}.shot.feat button{height:auto}.shot.feat img{aspect-ratio:1/1;height:auto}.gal .shot:last-child{grid-column:1 / -1}.gal .shot:last-child img{aspect-ratio:16/10}}
+.course{margin-top:clamp(48px,7vw,84px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--deep);color:var(--deep-ink);border-radius:var(--r-lg);padding:clamp(24px,4vw,52px);position:relative;overflow:hidden}
+.course::before{content:"";position:absolute;width:380px;height:380px;left:-140px;bottom:-200px;border-radius:50%;background:radial-gradient(rgba(242,195,210,.18),rgba(242,195,210,0) 70%);pointer-events:none}
+.course .eyebrow{color:var(--rose)}
+.course h3{font-size:clamp(34px,4.4vw,54px);line-height:1;margin:14px 0 14px}
+.course h3 .script{color:var(--rose)}
+.course p{margin:0;color:rgba(245,241,243,.75);font-size:16px;line-height:1.6}
+.course__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.course__item{border:1px solid rgba(242,195,210,.22);background:rgba(255,255,255,.04);border-radius:20px;padding:22px 20px;display:grid;gap:8px;align-content:start}
+.course__item i{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--rose);color:var(--deep)}
+.course__item i svg{width:24px;height:24px}
+.course__item small{font-family:var(--f-caps);font-size:11px;letter-spacing:.28em;color:var(--rose);margin-top:6px}
+.course__item b{font-family:var(--f-display);font-size:clamp(24px,2.4vw,28px);font-weight:600;line-height:1.1}
+.course__item span{font-size:14px;color:rgba(245,241,243,.7);line-height:1.45}
+.course__cta{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;border-top:1px solid rgba(242,195,210,.18);padding-top:22px}
+.course__cta p{font-family:var(--f-display);font-style:italic;font-size:clamp(19px,2vw,23px);color:var(--deep-ink)}
+.course .btn{background:var(--rose);color:var(--deep);box-shadow:none}
+@media(max-width:900px){.course{grid-template-columns:1fr}}
+@media(max-width:520px){.course__list{grid-template-columns:1fr}}
+/* trabalhos reais */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.shot{margin:0;position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--soft)}
+.shot button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.shot:hover img{transform:scale(1.045)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 20px 18px;background:linear-gradient(rgba(28,27,28,0),rgba(28,27,28,.85));color:#fff;pointer-events:none}
+.shot figcaption small{display:block;font-family:var(--f-caps);font-size:11px;letter-spacing:.3em;color:var(--rose);margin-bottom:4px}
+.shot figcaption b{font-family:var(--f-display);font-size:26px;font-weight:600;line-height:1.05}
+.shot .zoom{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.88);color:var(--deep);display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .3s}
+.shot:hover .zoom{opacity:1}
+.gal-cta{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-top:26px;padding:20px 24px;border-radius:var(--r-lg);background:var(--soft)}
+.gal-cta p{margin:0;font-family:var(--f-display);font-size:clamp(22px,2.4vw,28px);line-height:1.15}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shot figcaption{padding:36px 12px 11px}.shot figcaption b{font-size:18px}.shot figcaption small{font-size:9.5px;letter-spacing:.22em}.shot .zoom{opacity:1;width:30px;height:30px;top:8px;right:8px}.gal-cta{padding:18px}}
+/* política do primeiro agendamento */
+.policy{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(24px,4.5vw,64px);align-items:center;background:var(--deep);color:var(--deep-ink);border-radius:var(--r-lg);padding:clamp(20px,4vw,52px);margin-bottom:18px;position:relative;overflow:hidden}
+.policy::before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-180px;border-radius:50%;background:radial-gradient(rgba(242,195,210,.16),rgba(242,195,210,0) 70%);pointer-events:none}
+.policy__art{position:relative;display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -28px #000,0 0 0 1px rgba(242,195,210,.3)}
+.policy__art img{display:block;width:100%;height:auto;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.policy__art:hover img{transform:scale(1.03)}
+.policy__art span{position:absolute;right:10px;bottom:10px;white-space:nowrap;background:rgba(255,255,255,.92);color:var(--deep);font-size:11.5px;letter-spacing:.06em;padding:6px 11px;border-radius:999px}
+.policy .eyebrow{color:var(--rose)}
+.policy h3{font-size:clamp(36px,4.6vw,56px);line-height:1;margin:14px 0 14px}
+.policy h3 .script{color:var(--rose)}
+.policy .lead{color:rgba(245,241,243,.78)}
+.rules{list-style:none;padding:0;margin:24px 0;display:grid;gap:12px}
+.rules li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:15px 16px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(242,195,210,.16)}
+.rules .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--rose);color:var(--deep)}
+.rules li.no .ic{background:transparent;color:var(--rose);box-shadow:0 0 0 1.5px var(--rose) inset}
+.rules .ic svg{width:20px;height:20px}
+.rules b{display:block;font-size:16.5px;font-weight:600;margin-bottom:3px}
+.rules em{font-style:normal;display:inline-block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--rose);color:var(--deep);margin-bottom:6px}
+.rules li.no em{background:rgba(242,195,210,.14);color:var(--rose)}
+.rules span{display:block;font-size:14.5px;line-height:1.5;color:rgba(245,241,243,.72)}
+.policy__pix{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;border-radius:16px;background:rgba(242,195,210,.1);border:1px dashed rgba(242,195,210,.4)}
+.policy__pix div{flex:1;min-width:180px;font-size:13.5px;color:rgba(245,241,243,.72);line-height:1.4}
+.policy__pix code{display:block;font-family:var(--f-body);font-weight:600;font-size:20px;letter-spacing:.02em;color:#fff}
+.policy__pix .copy{border-color:var(--rose);color:var(--rose)}
+.policy__end{margin:18px 0 0;font-family:var(--f-script);font-size:clamp(24px,2.6vw,30px);color:var(--rose)}
+@media(max-width:860px){.policy{grid-template-columns:1fr}.policy__art{order:2;max-width:280px;width:100%;justify-self:center}}
+.info.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:980px){.info.two{grid-template-columns:1fr}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:120;background:rgba(18,17,18,.94);display:none;place-items:center;padding:56px 16px 24px}
+.lb.on{display:grid;animation:lbIn .3s ease}
+@keyframes lbIn{from{opacity:0}}
+.lb figure{margin:0;display:grid;gap:14px;justify-items:center;max-width:min(94vw,760px)}
+.lb img{max-width:100%;max-height:78vh;width:auto;height:auto;border-radius:14px;object-fit:contain}
+.lb figcaption{color:#fff;font-family:var(--f-display);font-size:24px;text-align:center}
+.lb figcaption small{display:block;font-family:var(--f-caps);font-size:11px;letter-spacing:.3em;color:var(--rose)}
+.lb button{position:absolute;border:0;cursor:pointer;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:26px;line-height:1;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.24)}
+.lb .x{top:14px;right:14px}
+.lb .pv{left:14px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:14px;top:50%;transform:translateY(-50%)}
+.lb.single .pv,.lb.single .nx{display:none}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:16px;transform:none}.lb{padding-bottom:80px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.intro{display:none}.rv{transform:none}.intro__mello{clip-path:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<div class="intro" id="intro" aria-hidden="true"><div class="intro__in"><div class="intro__jm">JM</div><div class="intro__name">STUDIO JULIANA</div><div class="intro__mello">Mello</div></div></div>
+
+<header class="nav"><div class="w"><div class="bar">
+  <a class="logo" href="#topo" aria-label="Studio Juliana Mello, início"><img src="img/logo.jpg" alt="" width="44" height="44"><span><small>STUDIO</small><b>JULIANA MELLO</b></span></a>
+  <ul>
+    <li><a href="#procedimentos">Procedimentos</a></li>
+    <li><a href="#trabalhos">Trabalhos</a></li>
+    <li><a href="#juliana">Quem sou eu</a></li>
+    <li><a href="#cursos">Cursos</a></li>
+    <li><a href="#antes">Antes de vir</a></li>
+    <li><a href="#local">Como chegar</a></li>
+  </ul>
+  <a class="btn" data-wa="Olá, Juliana! Vim pelo site e quero agendar um horário." href="#" target="_blank" rel="noopener">Agendar</a>
+</div></div></header>
+
+<main id="topo">
+<section class="hero"><div class="w hero-grid">
+  <div>
+    <div class="eyebrow">Beleza · Autoestima · Cuidado</div>
+    <h1>Realce sua beleza, eleve sua <span class="script">autoestima.</span></h1>
+    <p class="lead">Cílios, unhas, sobrancelhas e micropigmentação, além de cabelo e estética, num só lugar pertinho do Metrô Capão Redondo. Cada detalhe pensado para você sair ainda mais linda e confiante.</p>
+    <div class="cta-row">
+      <a class="btn" data-wa="Olá, Juliana! Vim pelo site e quero agendar um horário." href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>Agendar meu horário</a>
+      <a class="btn ghost" href="#procedimentos">Ver procedimentos</a>
+    </div>
+    <div class="hero-meta">
+      <div><b id="nServ">67</b>procedimentos com valor no site</div>
+      <div><b>45 min</b>cílios no Volume Express</div>
+      <div><b>2x</b>sem juros a partir de R$ 150</div>
+    </div>
+  </div>
+  <div class="arch rv">
+    <div class="arch__img"><img src="img/studio.jpg" alt="Recepção do Studio Juliana Mello" width="500" height="670"></div>
+    <div class="tag t1">Cílios · Unhas · Sobrancelhas</div>
+    <div class="tag t2">Próx. Metrô Capão Redondo</div>
+  </div>
+</div></section>
+
+<div class="ribbon" aria-hidden="true"><div class="t" id="ribbon"></div></div>
+
+<section id="procedimentos"><div class="w">
+  <div class="sec-head rv"><div class="eyebrow">Procedimentos e valores</div><h2 class="h2">Monte o seu <span class="script">momento.</span></h2><p class="lead">Escolha a área, toque no <b>+</b> dos serviços que você quer e mande tudo de uma vez para o WhatsApp da Juliana. Ela confirma o horário com você.</p></div>
+  <div class="search m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca2" type="search" placeholder="Procurar serviço, ex.: henna, francesinha" aria-label="Procurar serviço"></div>
+  <div class="menu">
+    <div class="cats" id="cats" role="tablist" aria-label="Áreas"></div>
+    <div><div class="panel" id="panel" aria-live="polite"></div><p class="fine">Valores do catálogo do studio, sujeitos a alteração. Cabelos: valores a partir de, conforme comprimento e volume.</p></div>
+  </div>
+</div></section>
+
+
+<section id="trabalhos" style="padding-top:0"><div class="w">
+  <div class="sec-head rv"><div class="eyebrow">Trabalhos reais</div><h2 class="h2">Feito aqui, no <span class="script">Studio.</span></h2><p class="lead">Resultados de clientes atendidas no Studio Juliana Mello, sem filtro e sem montagem. Toque na foto para ver em detalhe.</p></div>
+  <div class="gal">
+    <figure class="shot feat rv"><button type="button" data-full="img/real-olhar.jpg" data-g="gal" data-cap="Olhar completo" data-cat="Sobrancelhas e cílios" aria-label="Ampliar foto: Olhar completo"><img src="img/real-olhar.jpg" alt="Olhar completo feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:45% 45%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>SOBRANCELHAS E CÍLIOS</small><b>Olhar completo</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-brasileiro.jpg" data-g="gal" data-cap="Volume Brasileiro" data-cat="Cílios" aria-label="Ampliar foto: Volume Brasileiro"><img src="img/real-brasileiro.jpg" alt="Volume Brasileiro feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 50%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>CÍLIOS</small><b>Volume Brasileiro</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-esmeralda.jpg" data-g="gal" data-cap="Volume Esmeralda" data-cat="Cílios" aria-label="Ampliar foto: Volume Esmeralda"><img src="img/real-esmeralda.jpg" alt="Volume Esmeralda feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 50%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>CÍLIOS</small><b>Volume Esmeralda</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-softgel.jpg" data-g="gal" data-cap="Alongamento Soft Gel" data-cat="Unhas" aria-label="Ampliar foto: Alongamento Soft Gel"><img src="img/real-softgel.jpg" alt="Alongamento Soft Gel feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 45%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>UNHAS</small><b>Alongamento Soft Gel</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-gelf1.jpg" data-g="gal" data-cap="Alongamento em Gel F1" data-cat="Unhas" aria-label="Ampliar foto: Alongamento em Gel F1"><img src="img/real-gelf1.jpg" alt="Alongamento em Gel F1 feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 45%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>UNHAS</small><b>Alongamento em Gel F1</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-henna.jpg" data-g="gal" data-cap="Design com Henna" data-cat="Sobrancelhas" aria-label="Ampliar foto: Design com Henna"><img src="img/real-henna.jpg" alt="Design com Henna feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 30%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>SOBRANCELHAS</small><b>Design com Henna</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/real-labial.jpg" data-g="gal" data-cap="Micropigmentação Labial" data-cat="Micropigmentação" aria-label="Ampliar foto: Micropigmentação Labial"><img src="img/real-labial.jpg" alt="Micropigmentação Labial feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 40%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>MICROPIGMENTAÇÃO</small><b>Micropigmentação Labial</b></figcaption></figure>
+    <figure class="shot rv"><button type="button" data-full="img/bronze-marquinha.jpg" data-g="gal" data-cap="Bronze Saudável" data-cat="Estética" aria-label="Ampliar foto: Bronze Saudável"><img src="img/bronze-marquinha.jpg" alt="Bronze Saudável feito no Studio Juliana Mello" loading="lazy" width="800" height="1000" style="object-position:50% 35%"><span class="zoom" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg></span></button><figcaption><small>ESTÉTICA</small><b>Bronze Saudável</b></figcaption></figure>
+  </div>
+  <div class="gal-cta rv"><p>Gostou de algum? Agende o seu.</p><a class="btn" data-wa="Olá, Juliana! Vi os trabalhos no site e quero agendar um horário." href="#" target="_blank" rel="noopener">Quero agendar</a></div>
+</div></section>
+
+<section id="bronze"><div class="w bz">
+  <div class="rv">
+    <div class="eyebrow">Estética · Bronzeamento</div>
+    <h2>Bronze<strong>Saudável</strong></h2>
+    <p class="bz__tag">sua melhor versão, todos os dias.</p>
+    <p class="lead">Bronzeamento profissional e personalizado, que valoriza suas curvas, uniformiza o tom da pele e deixa você ainda mais poderosa. Realce sua beleza com saúde e confiança.</p>
+    <div class="bz__ben">
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></i><div><b>Cor uniforme e natural</b><span>Bronze impecável, sem manchas.</span></div></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></svg></i><div><b>Pele hidratada e saudável</b><span>Com ativos que cuidam enquanto bronzeia.</span></div></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>Resultado duradouro</b><span>Bronze que permanece por muito mais tempo.</span></div></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 3h12l4 6-10 12L2 9l4-6Z"/><path d="M2 9h20M12 21 8 9l4-6 4 6-4 12"/></svg></i><div><b>Autoestima e bem-estar</b><span>Sinta-se linda, confiante e pronta para tudo.</span></div></div>
+    </div>
+    <div class="bz__prices">
+      <div><small>Bronze a jato</small><b>R$ 150</b><em>uniforme e duradouro</em></div>
+      <div><small>Bronze express</small><b>R$ 100</b><em>prático e incrível</em></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" data-wa="Olá, Juliana! Vi o Bronze Saudável no site e quero agendar o meu bronze." href="#" target="_blank" rel="noopener">Agendar meu bronze</a>
+      <a class="btn ghost" href="#procedimentos" data-open-cat="estetica">Ver todos os valores</a>
+    </div>
+    <div class="bz__seals"><span>Produtos premium</span><span>Atendimento exclusivo</span><span>Resultados que encantam</span></div>
+  </div>
+  <div class="bz__art rv">
+    <div class="bz__main"><img src="img/bronze-costas.jpg" alt="Resultado de bronzeamento feito no Studio Juliana Mello" width="450" height="600" loading="lazy"></div>
+    <figure class="bz__side" style="margin:0"><img src="img/bronze-marquinha.jpg" alt="Marquinha do Bronze Saudável" width="260" height="478" loading="lazy"><figcaption>A marquinha</figcaption></figure>
+    <div class="bz__quote"><p>Mais que um bronze,</p><span>é sobre se sentir bem na própria pele.</span></div>
+  </div>
+</div></section>
+
+<section id="juliana"><div class="me__bg" aria-hidden="true">Juliana</div><div class="w me">
+  <div class="rv">
+    <div class="eyebrow">Quem sou eu</div>
+    <h2 class="h2" style="margin-block:16px 18px">Prazer, eu sou a <span class="script">Juliana.</span></h2>
+    <p class="lead">Tenho 41 anos, sou formada em Estética e estou há 25 anos na área da beleza. Antes de chegar aqui, trabalhei como professora e recepcionista e sonhava em ser modelo. Foi na beleza que eu me encontrei.</p>
+    <p class="lead">O Studio Juliana Mello é a realização do meu desejo de ter o meu próprio negócio. Hoje, além de atender, também ministro cursos de Alongamento de Cílios e Alongamento de Unhas. Cada atendimento é feito com o carinho de quem é apaixonada pelo dom que Deus me deu.</p>
+    <p class="me__quote">“Sou comprometida, batalhadora e sonhadora.”</p>
+    <div class="me__stats">
+      <div><b>25 anos</b><span>na área da beleza</span></div>
+      <div><b>Estética</b><span>formação na área</span></div>
+      <div><b>Cursos</b><span>de cílios e unhas ministrados por mim</span></div>
+    </div>
+    <div class="me__more">
+      <h3>Um pouco de mim</h3>
+      <div class="me__chips"><span>Minha família é meu porto seguro</span><span>Amo dançar e viajar</span><span>Reunir os amigos</span><span>Apaixonada pelo que faço</span></div>
+    </div>
+    <p class="me__sign">Juliana Mello<small>Fundadora do Studio</small></p>
+  </div>
+  <div class="me__pic rv">
+    <img src="img/juliana.jpg" alt="Juliana Mello, fundadora do Studio Juliana Mello, em seu studio" width="900" height="1350" loading="lazy">
+    <div class="me__tag">essa sou eu ♡</div>
+    <div class="me__badge"><b>25</b><span>anos de beleza</span></div>
+  </div>
+</div>
+<div class="w">
+  <div class="course rv" id="cursos">
+    <div>
+      <div class="eyebrow">Cursos com a Juliana</div>
+      <h3>Aprenda com quem <span class="script">vive a beleza.</span></h3>
+      <p>Com 25 anos na área e experiência como professora, eu ministro cursos para quem quer começar ou se aperfeiçoar na profissão, com a mesma dedicação e o mesmo cuidado que levo para cada atendimento.</p>
+    </div>
+    <div class="course__list">
+      <div class="course__item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path d="M6 6.8 4.6 5M12 6V3.6M18 6.8 19.4 5"/></svg></i><small>CURSO</small><b>Alongamento de Cílios</b><span>Técnicas de extensão de cílios para um resultado bonito, seguro e profissional.</span></div>
+      <div class="course__item"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M8 21V9a4 4 0 0 1 8 0v12"/><path d="M8 13h8"/><path d="M10 9.2a2 2 0 0 1 4 0V13h-4Z"/></svg></i><small>CURSO</small><b>Alongamento de Unhas</b><span>Técnicas de alongamento para unhas resistentes, elegantes e bem acabadas.</span></div>
+    </div>
+    <div class="course__cta"><p>Quer saber datas, valores e conteúdo? Fale comigo.</p><a class="btn" data-wa="Olá, Juliana! Vi no site que você ministra cursos e quero saber mais sobre o curso de alongamento de cílios / unhas." href="#" target="_blank" rel="noopener">Quero saber dos cursos</a></div>
+  </div>
+</div></section>
+
+<section id="sobre"><div class="w about">
+  <div class="pic rv"><img src="img/studio.jpg" alt="Interior do Studio Juliana Mello" width="500" height="670"><div class="seal"><img src="img/logo.jpg" alt="Logo Studio Juliana Mello" width="591" height="591"></div></div>
+  <div class="rv">
+    <div class="eyebrow">Quem somos</div>
+    <h2 class="h2" style="margin-block:16px 14px">Bem-vinda ao <span class="script">Studio.</span></h2>
+    <p class="lead">Somos especialistas em realçar sua beleza e elevar sua autoestima através de técnicas modernas e atendimento personalizado. Aqui, cada detalhe é pensado para que você se sinta ainda mais linda e confiante.</p>
+    <blockquote>Atendimento personalizado, ambiente aconchegante e técnicas atualizadas em cílios, unhas, sobrancelhas, micropigmentação e estética.</blockquote>
+    <div class="perks">
+      <div class="perk">Profissionais especializadas e qualificadas</div>
+      <div class="perk">Produtos premium e de alta qualidade</div>
+      <div class="perk">Ambiente aconchegante e moderno</div>
+      <div class="perk">Atendimento acolhedor e personalizado</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="antes" style="padding-top:0"><div class="w">
+  <div class="sec-head rv"><div class="eyebrow">Antes de vir</div><h2 class="h2">Tudo pronto para o seu <span class="script">horário.</span></h2></div>
+  <div class="policy rv" id="politica">
+    <button class="policy__art" type="button" data-full="img/regra-sinal.jpg" data-g="pol" data-cap="Regra do Sinal" data-cat="Política do studio" aria-label="Ampliar a arte da Regra do Sinal"><img src="img/regra-sinal.jpg" alt="Arte da Regra do Sinal do Studio Juliana Mello" loading="lazy" width="959" height="1300"><span>Ampliar ⤢</span></button>
+    <div>
+      <div class="eyebrow">Política do primeiro agendamento</div>
+      <h3>Regra do <span class="script">sinal.</span></h3>
+      <p class="lead">Nosso tempo é valioso e reservado especialmente para você. Por isso, no primeiro agendamento pedimos um sinal via Pix para garantir o seu horário, e contamos com a sua responsabilidade para que tudo aconteça da melhor forma.</p>
+      <ul class="rules">
+        <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7"/></svg></div><div><em>Devolvemos o sinal</em><b>Cancelamento com 24 horas de antecedência</b><span>Se precisar cancelar, avise com pelo menos 24 horas de antecedência e o seu sinal será devolvido.</span></div></li>
+        <li class="no"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></div><div><em>Não devolvemos o sinal</em><b>Não compareceu?</b><span>O não comparecimento sem aviso prévio gera prejuízo para a nossa agenda e para outras clientes que gostariam de ter esse horário.</span></div></li>
+        <li class="no"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17.2v.1"/></svg></div><div><em>Sinal não devolvido</em><b>Caso contrário</b><span>Cancelamentos com menos de 24 horas não têm o sinal devolvido. Agradecemos a compreensão e o respeito com o nosso trabalho e com outras clientes.</span></div></li>
+      </ul>
+      <div class="policy__pix"><div>Chave Pix · Itaú<code id="pixKey">11 97436-8220</code>Juliana Maria de Melo</div><button class="copy" type="button" id="copyPix">Copiar chave Pix</button></div>
+      <p class="policy__end">Seu horário é especial e feito para você ♡</p>
+    </div>
+  </div>
+  <div class="info two">
+    <div class="card rv">
+      <h3>Instruções</h3>
+      <ul>
+        <li><i>1</i>Chegue com 5 a 10 minutos de antecedência.</li>
+        <li><i>2</i>Evite trazer acompanhantes.</li>
+        <li><i>3</i>Atrasos acima de 10 minutos podem ser reagendados.</li>
+        <li><i>4</i>Para cílios, venha sem maquiagem nos olhos.</li>
+        <li><i>5</i>Em caso de doenças, alergias ou sensibilidade, avise antes.</li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3>Pagamento</h3>
+      <div class="big2x"><b>2x</b><span>sem juros no cartão a partir de R$ 150. Acima de 2x, consulte.</span></div>
+      <p style="font-size:15px;color:var(--muted)">Pix, dinheiro e cartão.</p>
+      <p style="font-size:15px;color:var(--muted)">O sinal do primeiro agendamento é feito por Pix. A chave está logo acima, na política do sinal.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="local" style="padding-top:0"><div class="w loc">
+  <div class="rv">
+    <div class="eyebrow">Como chegar</div>
+    <div class="addr">Estrada de Itapecerica, 3557</div>
+    <p class="lead">Próximo ao Metrô Capão Redondo, São Paulo.</p>
+    <div class="cta-row" style="margin-top:22px">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Estrada+de+Itapecerica%2C+3557%2C+S%C3%A3o+Paulo+SP" target="_blank" rel="noopener">Abrir no mapa</a>
+      <button class="btn ghost" id="copyAddr" type="button">Copiar endereço</button>
+    </div>
+    <div class="contacts">
+      <a data-wa="Olá, Juliana! Vim pelo site." href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>(11) 97436-8220 · agendamento fácil e rápido</a>
+      <a href="https://www.instagram.com/studiojulianamello/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@studiojulianamello</a>
+    </div>
+  </div>
+  <div class="metro rv">
+    <b>REFERÊNCIA</b>
+    <strong>Estação Capão Redondo</strong>
+    <span class="line5"><i></i>Linha 5 Lilás do Metrô</span>
+    <p class="lead" style="font-size:16px">Atendimento com hora marcada. Agende pelo WhatsApp antes de vir.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div class="big">Obrigada pela confiança!</div>
+  <p>Será um prazer cuidar de você.</p>
+  <a class="btn" data-wa="Olá, Juliana! Quero agendar meu horário." href="#" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+  <div class="fl">Studio Juliana Mello · Estrada de Itapecerica, 3557 · São Paulo, SP</div>
+</div></footer>
+
+<a class="wa" id="wa" data-wa="Olá, Juliana! Vim pelo site e quero agendar." href="#" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg></a>
+
+<div class="bag" id="bag" aria-live="polite">
+  <div class="bag__list" id="bagList"></div>
+  <div class="bag__bar">
+    <button class="bag__toggle" id="bagToggle" type="button" aria-expanded="false"><span class="bag__count" id="bagCount">0</span><span class="bag__sum"><b id="bagTotal">R$ 0,00</b><small id="bagHint">Toque para ver a lista</small></span></button>
+    <a class="btn" id="bagWa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg><span>Agendar</span></a>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="x" type="button" id="lbX" aria-label="Fechar">×</button><button class="pv" type="button" id="lbP" aria-label="Foto anterior">‹</button><figure><img id="lbImg" alt=""><figcaption><small id="lbCat"></small><span id="lbCap"></span></figcaption></figure><button class="nx" type="button" id="lbN" aria-label="Próxima foto">›</button></div>
+<script>
+(function(){
+"use strict";
+var WHATS="5511974368220";
+/* ===== catálogo (textos e valores do catálogo do studio) ===== */
+var CATS=[
+ {id:"cilios",n:"Cílios",s:"Realce o seu olhar",img:"real-brasileiro",pos:"50% 50%",groups:[{items:[
+  ["Volume Jade",130,"Usamos 2 fios do volume Brasileiro em formato Y, conhecido como Mega Brasileiro. Resultado natural, leve e delicado."],
+  ["Volume Diamante",130,"Cílios 5D, também conhecido como Volume Inglês. Fios tecnológicos prontos (fans), com 4 ou 5 fios unidos na base e abertos em W. Olhar marcante e sofisticado."],
+  ["Volume Esmeralda",130,"Cílios 3D (Egípcio). Fios especiais em formato de W, com três ou quatro pontas unidas em uma única base. Olhar volumoso, definido e elegante."],
+  ["Volume Rubi (Brasileiro)",130,"Volume Brasileiro feito com fio Y. Resultado mais natural, com fios bem distribuídos, definindo e alongando o olhar."],
+  ["Cílios 30+",180,"Fios tecnológicos para um olhar intenso e volumoso. Não precisa de manutenção e dura em média de 30 a 40 dias."],
+  ["Volume Fox (Fox Eyes)",150,"Olhar alongado, levantado e com efeito “puxadinho” para as laterais, imitando o formato dos olhos de uma raposa."],
+  ["Técnica Volume Express",100,"Cílios preenchidos e naturais. Aplicação em 45 minutos.",{tag:"45 min"}],
+  ["Manutenção até 20 dias",100,"Reposição dos fios para manter seus cílios sempre lindos."],
+  ["Manutenção de 21 a 30 dias",115,"Reposição dos fios para manter seus cílios sempre lindos."],
+  ["Lash Lifting",130,"Curva, levanta e alinha os cílios naturais desde a raiz, sem extensões ou cílios postiços. Olhar mais aberto e natural."]]}]},
+ {id:"gel",n:"Unhas em gel",s:"Beleza, resistência e elegância",img:"real-softgel",pos:"50% 40%",note:"<b>Já incluso:</b> cutícula e esmaltação em gel. Decoração: consulte o valor. Reposição de unha fora da data de manutenção: <b>R$ 15,00 cada</b>.",groups:[{items:[
+  ["Alongamento em gel com fibra de vidro",170,"Unhas mais resistentes, naturais e elegantes."],
+  ["Soft Gel (postiça realista express)",130,"Alongamento com aparência natural, leve, resistente e super elegante."],
+  ["Alongamento em gel com molde",145,"Mais praticidade, resistência e resultado uniforme."],
+  ["Banho de gel",115,"Feito na própria unha natural: fortalece, corrige imperfeições e dá um acabamento leve e sofisticado."],
+  ["Manutenção do alongamento até 30 dias",115,"Reposição e ajuste do alongamento, mantendo suas unhas sempre perfeitas."]]}]},
+ {id:"maos",n:"Mãos e pés",s:"Cuidado e bem-estar em cada detalhe",img:"maos",pos:"50% 40%",groups:[
+  {t:"Mãos",items:[["Esmaltação mão ou pé",22,""],["Manicure",45,""],["Manicure francesinha",49,""],["Manicure com banho de cristal",70,""],["Manicure com top gel",55,""],["Manicure com esmaltação em gel",80,""]]},
+  {t:"Pés",items:[["Pedicure",48,""],["Pedicure francesinha",50,""],["Pedicure com escalda-pés",58,""],["Pedicure com esmaltação em gel",65,""],["Pedicure com plástica dos pés",85,""]]},
+  {t:"Combo",items:[["Pedicure + manicure tradicional",70,"As duas juntas, com valor especial.",{tag:"Combo"}]]}]},
+ {id:"sobrancelhas",n:"Sobrancelhas",s:"Harmonia, expressão e beleza",img:"real-henna",pos:"50% 32%",groups:[{items:[
+  ["Design de sobrancelha",40,"Com pinça ou cera. Modelagem personalizada para valorizar o seu olhar."],
+  ["Design com henna",55,"Preenche e define, realçando o formato com um efeito natural e harmonioso."],
+  ["Design com tintura",50,"Define e realça o formato com cor, para um olhar mais expressivo."],
+  ["Brow lamination",125,"Define, alinha e realça os fios, para um olhar mais marcante e sofisticado."]]}]},
+ {id:"micro",n:"Micropigmentação",s:"Realce a sua beleza natural",img:"real-labial",pos:"50% 38%",groups:[{items:[
+  ["Micropigmentação de sobrancelhas",295,"Define, corrige falhas e realça o seu olhar com técnica personalizada e resultado natural."],
+  ["Micropigmentação labial",295,"Devolve a cor, define o contorno e realça a beleza natural dos seus lábios."],
+  ["Retoque anual de micropigmentação",230,"Mantém o resultado sempre bonito, com cor e definição por mais tempo."],
+  ["Retoque após 30 dias (sobrancelha)",70,""],
+  ["Retoque após 60 dias (lábios)",85,""]]}]},
+ {id:"cabelos",n:"Cabelos",s:"Cuidado, beleza e transformação",img:"cabelo",pos:"50% 25%",from:true,groups:[{items:[
+  ["Aplicação de coloração com tinta da cliente",100,""],["Coloração / tonalização",130,""],["Corte e escova",110,""],["Escova",70,""],["Escova botox",140,""],["Escova e prancha",75,""],["Escova progressiva sem formol",180,""],["Progressiva com formol",180,""],["Hidratação + escova",100,""],["Reconstrução + escova",115,""],["Secagem",50,""]]}]},
+ {id:"estetica",n:"Estética",s:"Cuidado e beleza para a sua pele",img:"bronze-costas",pos:"50% 25%",groups:[
+  {t:"Bronzeamento",items:[["Bronze a jato",150,"Bronzeado uniforme, natural e duradouro."],["Bronze express",100,"Praticidade e um bronzeado incrível."],["Banho de lua com esfoliação",120,"Pele renovada, macia e iluminada."],["Esfoliação (preparação para o bronze)",50,"Prepara a pele, remove as células mortas e potencializa o resultado do bronze."]]},
+  {t:"Depilação",items:[["Depilação perna inteira",70,""],["Depilação meia perna",45,""],["Depilação de axila",30,""],["Depilação íntima",85,""],["Depilação rosto",50,""],["Depilação do buço",20,""],["Depilação do nariz",20,""]]},
+  {t:"Rosto",items:[["Limpeza de pele",145,"Pele mais limpa, uniforme e saudável."],["Dermaplaning facial",90,"Renova a pele, remove células mortas e deixa o rosto mais liso e iluminado."],["Spa labial",70,"Hidratação profunda, devolve maciez, viço e saúde para os seus lábios."]]}]},
+ {id:"laser",n:"Laser",s:"Uma vez por mês · valor por sessão",img:"laser-rosto",pos:"50% 30%",note:"<b>Laser Day:</b> o atendimento a laser acontece uma vez por mês, com poucos horários. Pergunte a próxima data pelo WhatsApp.",groups:[{items:[
+  ["Tratamento de micose",139,"Unhas mais saudáveis e bonitas.",{sess:1,img:"ad-micose"}],
+  ["Remoção de micropigmentação",180,"Elimina pigmentos com segurança e tecnologia.",{sess:1,img:"ad-micro"}],
+  ["Remoção de tatuagem",100,"Diga adeus à tatuagem com mais liberdade. Valor varia conforme o tamanho.",{sess:1,from:1,img:"ad-tattoo"}],
+  ["Peeling de Hollywood",200,"Pele mais limpa, uniforme e radiante.",{sess:1,img:"ad-peeling"}],
+  ["Clareamento de axilas",149,"",{sess:1}],
+  ["Clareamento íntimo",198,"",{sess:1}]]}]}
+];
+
+/* ===== util ===== */
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function brl(n){return "R$ "+n.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})}
+function wa(msg){return "https://wa.me/"+WHATS+"?text="+encodeURIComponent(msg)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(t){var e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("on")},2400)}
+var PLUS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+
+/* índice de serviços */
+var ALL=[],BY={};
+CATS.forEach(function(c){c.groups.forEach(function(g){g.items.forEach(function(it,ix){
+  var o=it[3]||{};var id=c.id+"-"+(g.t||"g")+"-"+ix;
+  var s={id:id,n:it[0],p:it[1],d:it[2],tag:o.tag,from:!!(c.from||o.from),sess:!!o.sess,img:o.img,cat:c};
+  ALL.push(s);BY[id]=s;g._ids=(g._ids||[]).concat(id);
+})})});
+$("#nServ").textContent=ALL.length;
+
+/* ===== entrada ===== */
+(function(){var it=$("#intro");if(!it)return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){it.remove();return}
+  document.documentElement.style.overflow="hidden";
+  setTimeout(function(){it.classList.add("done");document.documentElement.style.overflow="";setTimeout(function(){it.remove()},1100)},2100);
+})();
+
+/* ===== faixa ===== */
+(function(){var w=[["Cílios","beleza"],["Unhas","elegância"],["Sobrancelhas","expressão"],["Micropigmentação","naturalidade"],["Cabelos","transformação"],["Estética","cuidado"]];
+var h=w.map(function(x){return "<span>"+x[0].toUpperCase()+" <i>"+x[1]+"</i></span>"}).join("");$("#ribbon").innerHTML=h+h})();
+
+/* ===== sacolinha ===== */
+var bag=[];
+function inBag(id){return bag.indexOf(id)>-1}
+function toggle(id){var i=bag.indexOf(id);if(i>-1)bag.splice(i,1);else{bag.push(id);toast(BY[id].n+" adicionado")}renderBag();syncButtons()}
+function priceLabel(s){return (s.from?"a partir de ":"")+brl(s.p)+(s.sess?" por sessão":"")}
+function renderBag(){
+  var el=$("#bag"),tot=0,from=false;
+  bag.forEach(function(id){var s=BY[id];tot+=s.p;if(s.from)from=true});
+  $("#bagCount").textContent=bag.length;
+  $("#bagTotal").textContent=(from?"a partir de ":"")+brl(tot);
+  $("#bagHint").textContent=bag.length===1?"1 serviço · toque para ver":bag.length+" serviços · toque para ver";
+  $("#bagList").innerHTML='<ul>'+bag.map(function(id){var s=BY[id];return '<li><span>'+esc(s.n)+'</span><span style="white-space:nowrap">'+priceLabel(s)+'<button type="button" data-rm="'+id+'">tirar</button></span></li>'}).join("")+'</ul><p class="tot">Total estimado. A Juliana confirma os valores e o horário com você.</p>';
+  $$("#bagList [data-rm]").forEach(function(b){b.onclick=function(){toggle(b.dataset.rm)}});
+  var msg="Olá, Juliana! Vim pelo site e quero agendar:\n"+bag.map(function(id){var s=BY[id];return "• "+s.n+" ("+priceLabel(s)+")"}).join("\n")+"\n\nTotal estimado: "+(from?"a partir de ":"")+brl(tot)+"\nQual o melhor horário?";
+  $("#bagWa").href=wa(msg);
+  el.classList.toggle("on",bag.length>0);
+  if(!bag.length){el.classList.remove("open");$("#bagToggle").setAttribute("aria-expanded","false")}
+  $("#wa").classList.toggle("hide",bag.length>0);
+}
+$("#bagToggle").onclick=function(){var o=$("#bag").classList.toggle("open");this.setAttribute("aria-expanded",o)};
+function syncButtons(){$$("[data-add]").forEach(function(b){var on=inBag(b.dataset.add);b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",(on?"Tirar ":"Adicionar ")+BY[b.dataset.add].n)})}
+function addBtn(id){return '<button class="add" type="button" data-add="'+id+'" aria-pressed="false">'+PLUS+'</button>'}
+
+/* ===== procedimentos ===== */
+var cur="cilios",query="";
+function itemRow(s,showCat){
+  return '<div class="item"><div>'+(showCat?'<span class="cat-of">'+esc(s.cat.n.toUpperCase())+'</span>':'')+'<h4>'+esc(s.n)+(s.tag?'<em>'+esc(s.tag)+'</em>':'')+'</h4>'+(s.d?'<p>'+esc(s.d)+'</p>':'')+'</div><div class="price">'+(s.from?'<small>a partir de</small>':'')+(s.sess&&!s.from?'<small>por sessão</small>':'')+brl(s.p)+'</div>'+addBtn(s.id)+'</div>';
+}
+function renderCats(){
+  $("#cats").innerHTML='<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="busca" type="search" placeholder="Procurar serviço" aria-label="Procurar serviço" value="'+esc(query)+'"></div>'+CATS.map(function(c){var n=c.groups.reduce(function(a,g){return a+g.items.length},0);return '<button class="cat" role="tab" type="button" data-c="'+c.id+'" aria-selected="'+(c.id===cur&&!query)+'"><img src="img/'+c.img+'.jpg" alt="" style="object-position:'+c.pos+'"><span><b>'+c.n+'</b><small>'+n+' serviços</small></span></button>'}).join("");
+  $$("#cats .cat").forEach(function(b){b.onclick=function(){cur=b.dataset.c;setQuery("");renderCats();renderPanel();if(innerWidth<901){var p=$("#panel");var y=p.getBoundingClientRect().top+scrollY-150;scrollTo({top:y,behavior:"smooth"})}}});
+  var bi=$("#busca");bi.oninput=function(){setQuery(bi.value,true)};
+}
+function setQuery(v,fromInput){query=v.trim();$("#busca2").value=v;if($("#busca")&&$("#busca")!==document.activeElement)$("#busca").value=v;renderPanel();$$("#cats .cat").forEach(function(b){b.setAttribute("aria-selected",!query&&b.dataset.c===cur)})}
+$("#busca2").oninput=function(){setQuery(this.value,true)};
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+function renderPanel(){
+  var p=$("#panel");
+  if(query){
+    var q=norm(query),res=ALL.filter(function(s){return norm(s.n+" "+s.d+" "+s.cat.n).indexOf(q)>-1});
+    p.innerHTML='<div class="panel__body"><div class="grp">'+res.length+' RESULTADO'+(res.length===1?'':'S')+' PARA “'+esc(query.toUpperCase())+'”</div>'+(res.length?res.map(function(s){return itemRow(s,true)}).join(""):'<div class="empty">Nada encontrado. Tente outra palavra ou chame a Juliana no WhatsApp.</div>')+'</div>';
+  }else{
+    var c=CATS.filter(function(x){return x.id===cur})[0];
+    p.innerHTML='<div class="panel__head"><img src="img/'+c.img+'.jpg" alt="" style="object-position:'+c.pos+'"><h3>'+c.n+'</h3><p>'+c.s+'</p></div><div class="panel__body">'+c.groups.map(function(g){return (g.t?'<div class="grp">'+g.t.toUpperCase()+'</div>':'')+g._ids.map(function(id){return itemRow(BY[id])}).join("")}).join("")+(c.note?'<div class="note">'+c.note+'</div>':'')+'</div>';
+  }
+  $$("#panel [data-add]").forEach(function(b){b.onclick=function(){toggle(b.dataset.add)}});
+  syncButtons();
+}
+renderCats();renderPanel();
+
+/* ===== cópias, links, revelar ===== */
+function copy(t,ok){try{navigator.clipboard.writeText(t).then(function(){toast(ok)},function(){toast(t)})}catch(e){toast(t)}}
+$("#copyAddr").onclick=function(){copy("Estrada de Itapecerica, 3557 - próximo ao Metrô Capão Redondo, São Paulo - SP","Endereço copiado")};
+$("#copyPix").onclick=function(){copy("11974368220","Chave Pix copiada")};
+$$("[data-wa]").forEach(function(a){a.href=wa(a.getAttribute("data-wa"))});
+renderBag();syncButtons();
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});$$(".rv").forEach(function(el){io.observe(el)})}else $$(".rv").forEach(function(el){el.classList.add("in")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("#bag").classList.remove("open")}});
+$$("[data-open-cat]").forEach(function(a){a.addEventListener("click",function(){var c=$('#cats .cat[data-c="'+a.getAttribute("data-open-cat")+'"]');if(c)c.click()})});
+(function(){var lb=$("#lb"),img=$("#lbImg"),list=[],ix=0,last=null;
+function show(i){ix=(i+list.length)%list.length;var t=list[ix];img.src=t.getAttribute("data-full");img.alt=t.getAttribute("data-cap");$("#lbCap").textContent=t.getAttribute("data-cap");$("#lbCat").textContent=t.getAttribute("data-cat")||""}
+function close(){lb.classList.remove("on");document.body.style.overflow="";if(last)last.focus()}
+$$("[data-full]").forEach(function(t){t.addEventListener("click",function(){last=t;list=$$('[data-g="'+t.getAttribute("data-g")+'"]');lb.classList.toggle("single",list.length<2);show(list.indexOf(t));lb.classList.add("on");document.body.style.overflow="hidden";$("#lbX").focus()})});
+$("#lbX").onclick=close;$("#lbP").onclick=function(){show(ix-1)};$("#lbN").onclick=function(){show(ix+1)};
+lb.addEventListener("click",function(e){if(e.target===lb||e.target.tagName==="FIGURE")close()});
+document.addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();else if(e.key==="ArrowLeft")show(ix-1);else if(e.key==="ArrowRight")show(ix+1)});
+var sx=0;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50&&list.length>1)show(ix+(d<0?1:-1))});
+})();
+})();
+</script>
+
+</body>
+</html>
